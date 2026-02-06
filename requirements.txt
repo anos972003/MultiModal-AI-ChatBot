@@ -1,0 +1,16 @@
+streamlit
+torch
+transformers
+accelerate
+bitsandbytes
+langchain
+langchain-huggingface
+langchain-community
+chromadb
+pypdf
+arxiv
+gtts
+openai-whisper
+audio-recorder-streamlit
+Pillow
+sentence-transformers
